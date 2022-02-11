@@ -9,6 +9,6 @@
 + [Historias de Usuario Conceptual Unificado](Historias-de-Usuario-Conceptual-Unificado)
 ---------
 #### Diseño
-+ Diseño UML de la solución
++ [Diseño UML de la solución](Diseño-UML-de-la-solución)
 ---------
 #### Glosario
