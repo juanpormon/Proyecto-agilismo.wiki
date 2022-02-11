@@ -5,7 +5,7 @@
 ---------
 #### Historias de Usuario
 + [Historias de Usuario Juan David Portilla](Historias-de-Usuario-Juan-David-Portilla)
-+ Historias de Usuario Andrés Cardenas
++ [Historias de Usuario Andrés Cardenas](Historias-de-Usuario-Andrés-Cardenas)
 + Historias de Usuario Conceptual Unificado
 ---------
 #### Diseño
